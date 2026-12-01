@@ -1,0 +1,6 @@
+{
+  "name": "Daily Expense",
+  "description": "Simple offline daily expense tracker with customizable categories, visual dashboard charts, filtered PDF and CSV reports, English and Urdu RTL interface, and file backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
